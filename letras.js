@@ -236,48 +236,10 @@ That's the jingle bell rock
 Feliz Navidad
 Feliz Navidad
 Feliz Navidad, prospero año y felicidad
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad, prospero año y felicidad
 I wanna wish you a merry Christmas
 I wanna wish you a merry Christmas
 I wanna wish you a merry Christmas
 From the bottom of my heart
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-From the bottom of my heart
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad, prospero año y felicidad
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad, prospero año y felicidad
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-From the bottom of my heart
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-From the bottom of my heart
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad, prospero año y felicidad
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad, prospero año y felicidad
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-From the bottom of my heart
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-I wanna wish you a merry Christmas
-From the bottom of my heart
-Feliz Navidad
-Feliz Navidad
-Feliz Navidad, prospero año y felicidad
 `,
 
 };
