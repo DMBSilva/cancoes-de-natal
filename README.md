@@ -1,8 +1,8 @@
 # Canções de Natal
 
-Site para mostrar na TV na noite de Natal: lista de 12 canções e a letra completa de cada uma, com um fundo animado diferente em cada música.
+Site para mostrar na TV na noite de Natal: lista de 13 canções e a letra completa de cada uma, com um fundo animado diferente em cada música.
 
-É uma única página (`index.html`) sem dependências: as letras de tipo estão incluídas no ficheiro, por isso funciona também sem internet.
+O site é o `index.html`; as letras que faltam acrescentam-se no `letras.js`. Não há dependências externas: as letras de tipo estão incluídas no ficheiro, por isso funciona também sem internet.
 
 ## Como usar
 - **Lista:** setas para escolher, Enter ou OK para abrir.
@@ -11,3 +11,6 @@ Site para mostrar na TV na noite de Natal: lista de 12 canções e a letra compl
 
 ## Publicar no Render
 New → Static Site → escolher este repositório → Build Command vazio (ou `echo ok`) → Publish Directory `.`
+
+## Acrescentar letras
+Abra `letras.js` no GitHub, carregue no lápis (Edit), cole a letra entre as crases da música certa e carregue em Commit changes. As instruções estão no topo do ficheiro.
