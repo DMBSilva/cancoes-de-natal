@@ -22,26 +22,7 @@ Que lindo que está.
 Olha o Pai Natal De barbas branquinhas
 Traz o saco cheio
 De lindas prendinhas.
-
-Pinheirinho, pinheirinho
-De ramos verdinhos
-P’ra enfeitar, p’ra enfeitar
-Bolas, bonequinhos.
-
-Uma bola aqui,
-Outra acolá
-Luzinhas que piscam
-Que lindo que está.
-
-Olha o Pai Natal
-De barbas branquinhas
-Traz o saco cheio
-De lindas prendinhas.
-
-É Natal! É Natal!
-Tudo bate o pé,
-Vamos pôr o sapatinho
-Lá na chaminé! (bis)`,
+`,
 
 "e-natal": `
 É Natal, é Natal
