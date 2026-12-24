@@ -254,6 +254,7 @@ And we, we got upsot.
 
 R2`},
 {id:'jingle-bell-rock',t:'Jingle Bell Rock',o:'Bobby Helms, 1957',l:'en'},
+{id:'feliz-navidad',t:'Feliz Navidad',o:'José Feliciano, 1970',l:'es'},
 {id:'we-wish-you',t:'We Wish You a Merry Christmas',o:'Tradicional inglesa',l:'en',x:`We wish you a merry Christmas,
 We wish you a merry Christmas,
 We wish you a merry Christmas
@@ -294,7 +295,7 @@ const row=(s,i)=>`<a href="#${s.id}" data-i="${i}" lang="${s.l}"${s.todo?' class
 const RW=Math.ceil(SONGS.length/2);
 $('colA').innerHTML=SONGS.slice(0,RW).map(row).join('');
 $('colB').innerHTML=SONGS.slice(RW).map((s,i)=>row(s,i+RW)).join('');
-const P=[[272,250],[345,272],[196,398],[298,412],[404,396],[150,566],[262,582],[360,584],[446,562],[128,752],[262,778],[410,772],[338,686]];
+const P=[[272,250],[345,272],[196,398],[298,412],[404,396],[150,566],[262,582],[360,584],[446,562],[128,752],[262,778],[410,772],[338,686],[214,690]];
 const C=['#f6c25b','#d8323c','#fff4df'],D=['#d3942d','#a31a28','#e3c9a4'];
 $('balls').innerHTML=P.map(([x,y],i)=>`<g class="ball" data-i="${i}"><circle class="halo" cx="${x}" cy="${y}" r="56" fill="url(#halo)"/><path d="M${x-6} ${y-30}h12v12h-12z" fill="#e9a93a"/><circle cx="${x}" cy="${y}" r="22" fill="${C[i%3]}"/><path d="M${x+8} ${y-20.5}A22 22 0 0 1 ${x-14} ${y+17}A26 26 0 0 0 ${x+8} ${y-20.5}z" fill="${D[i%3]}"/><circle cx="${x-8}" cy="${y-8}" r="5" fill="#fff" opacity=".85"/></g>`).join('');
 
@@ -327,7 +328,7 @@ const FX={
 'deck-the-halls':[['#1d6b4c','#0a3022','#07241a'],()=>move('fall',20,2.2,3.8,17,.7,()=>holly,6)],
 'the-first-noel':[['#274a86','#0d1a3d','#0a142f'],()=>stars(60,75)+glow(89,17,34,'rgba(255,226,140,.42)')+`<i class="spin" style="left:89%;top:17%;width:44rem;height:44rem;margin:-22rem 0 0 -22rem;opacity:.13"><svg viewBox="0 0 100 100">${rep(12,i=>`<path d="M50 50L46 0H54z" fill="#ffe7a0" transform="rotate(${i*30} 50 50)"/>`)}</svg></i><i style="left:89%;top:17%;width:8rem;margin:-4rem 0 0 -4rem"><svg viewBox="0 0 100 100"><path fill="#ffe08a" d="M50 0L57 40L78 22L60 43L100 50L60 57L78 78L57 60L50 100L43 60L22 78L40 57L0 50L40 43L22 22L43 40z"/><circle cx="50" cy="50" r="9" fill="#fff"/></svg></i>`],
 'hark-the-herald':[['#7d4710','#3a1c08','#311705'],()=>glow(50,0,70,'rgba(255,214,120,.3)')+move('rise',20,1.5,2.6,17,.42,i=>notes[i%2],8)]};
-const MAP={'pinheiro':[['#1d6b4c','#0a3022','#07241a'],()=>glow(50,0,60,'rgba(255,240,200,.2)')+snow(70,9)],'e-natal':'alegrem-se-os-ceus','alegrem-se-os-ceus':'joy-to-the-world','ah-vinde-todos':'adeste-fideles','vamos-cantar-as-janeiras':'o-menino-esta-dormindo','a-todos-um-bom-natal':'the-first-noel','natal-africano':'hark-the-herald','entao-e-natal':'silent-night','jingle-bell-rock':[['#5a1f86','#230b3d','#1a072e'],()=>FX['jingle-bells'][1]()+FX['alegrem-se-os-ceus'][1]()],'we-wish-you':'deck-the-halls'};
+const MAP={'pinheiro':[['#1d6b4c','#0a3022','#07241a'],()=>glow(50,0,60,'rgba(255,240,200,.2)')+snow(70,9)],'e-natal':'alegrem-se-os-ceus','alegrem-se-os-ceus':'joy-to-the-world','ah-vinde-todos':'adeste-fideles','vamos-cantar-as-janeiras':'o-menino-esta-dormindo','a-todos-um-bom-natal':'the-first-noel','natal-africano':'hark-the-herald','entao-e-natal':'silent-night','jingle-bell-rock':[['#5a1f86','#230b3d','#1a072e'],()=>FX['jingle-bells'][1]()+FX['alegrem-se-os-ceus'][1]()],'we-wish-you':'deck-the-halls','feliz-navidad':[['#b3471f','#561c0a','#3d1205'],()=>FX['hark-the-herald'][1]()+FX['alegrem-se-os-ceus'][1]()]};
 const FXN={};SONGS.forEach(s=>{const m=MAP[s.id];FXN[s.id]=m===undefined?FX[s.id]:typeof m==='string'?FX[m]:m});
 function effect(){
   const[c,f]=FXN[SONGS[cur].id],el=$('song');['--a','--b','--hill'].forEach((v,i)=>el.style.setProperty(v,c[i]));

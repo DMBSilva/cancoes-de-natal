@@ -32,4 +32,7 @@ window.LETRAS = {
 "jingle-bell-rock": `
 `,
 
+"feliz-navidad": `
+`,
+
 };

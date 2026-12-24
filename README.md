@@ -1,6 +1,6 @@
 # Canções de Natal
 
-Site para mostrar na TV na noite de Natal: lista de 13 canções e a letra completa de cada uma, com um fundo animado diferente em cada música.
+Site para mostrar na TV na noite de Natal: lista de 14 canções e a letra completa de cada uma, com um fundo animado diferente em cada música.
 
 O site é o `index.html`; as letras que faltam acrescentam-se no `letras.js`. Não há dependências externas: as letras de tipo estão incluídas no ficheiro, por isso funciona também sem internet.
 
