@@ -12,7 +12,7 @@ window.LETRAS = {
 Pinheirinho, pinheirinho
 De ramos verdinhos
 P’ra enfeitar, p’ra enfeitar
-Bolas, bonequinhos. (bis)
+Bolas, bonequinhos.
 
 Uma bola aqui,
 Outra acolá
@@ -26,7 +26,7 @@ De lindas prendinhas.
 Pinheirinho, pinheirinho
 De ramos verdinhos
 P’ra enfeitar, p’ra enfeitar
-Bolas, bonequinhos. (bis)
+Bolas, bonequinhos.
 
 Uma bola aqui,
 Outra acolá
