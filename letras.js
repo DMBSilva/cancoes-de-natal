@@ -56,25 +56,6 @@ Em que nasceu o Salvador,
 Os anjos, com voz amorosa,
 Deram no céu este clamor:
 "Gló-o-o-o-o-o-o-o-o-o-o-o-o-o-o-oria in excelsis Deo!" (Bis)
-
-Cantava em nossas campinhas             
-Esta noite um Querubim
-E com vozes argentinas
-Tornavam outros assim:
-"Gló-o-o-o-o-o-o-o-o-o-o-o-o-o-o-oria in excelsis Deo!" (Bis)
-
-Ao Menino levai mimos,
-A vosso rei adorai;
-E com voz harmoniosa
-Jubilosos entoai:
-
-"Gló-o-o-o-o-o-o-o-o-o-o-o-o-o-o-oria in excelsis Deo!" (Bis)
-
-À lapinha de Belém
-Alegres todos correi;
-Ide ver o Deus Menino
-E com os anjos dizei:
-"Gló-o-o-o-o-o-o-o-o-o-o-o-o-o-o-oria in excelsis Deo!" (Bis)
 `,
 
 "vamos-cantar-as-janeiras": `
