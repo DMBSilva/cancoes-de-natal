@@ -249,7 +249,7 @@ SONGS.forEach(s=>{
   return{ref:m[1]?'Refrão (2 vezes)':'Refrão',v:m[2]?b.slice(m[0].length).trim().split('\n'):[]}})});
 
 const $=i=>document.getElementById(i);
-const row=(s,i)=>`<a href="#${s.id}" data-i="${i}" lang="${s.l}"${s.todo?' class="todo"':''}><b>${s.t}</b>${s.todo?'<small lang="pt-PT">Letra por acrescentar</small>':s.o?`<small lang="pt-PT">${s.o}</small>`:''}</a>`;
+const row=(s,i)=>`<a href="#${s.id}" data-i="${i}" lang="${s.l}"${s.todo?' class="todo"':''}><b>${s.t}</b>${s.todo?'<small lang="pt-PT">Letra por acrescentar</small>':''}</a>`;
 const RW=Math.ceil(SONGS.length/2);
 $('colA').innerHTML=SONGS.slice(0,RW).map(row).join('');
 $('colB').innerHTML=SONGS.slice(RW).map((s,i)=>row(s,i+RW)).join('');
@@ -325,7 +325,7 @@ function fit(){ // escolhe o número de colunas que dá a letra maior
   put(win);v.style.fontSize=top+'px';
 }
 function draw(){
-  const s=SONGS[cur];$('title').textContent=s.t;$('title').lang=s.l;$('part').textContent=s.o;effect();fit();
+  const s=SONGS[cur];$('title').textContent=s.t;$('title').lang=s.l;$('part').hidden=true;effect();fit();
 }
 function route(){
   const i=SONGS.findIndex(s=>'#'+s.id===location.hash),was=cur;
