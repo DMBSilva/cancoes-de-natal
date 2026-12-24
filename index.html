@@ -197,7 +197,12 @@ Um lugarzinho no Céu.
 R:Olhei para o céu, estava estrelado,
 Vi o Deus Menino em palhas deitado.
 Em palhas deitado, em palhas estendido,
-Filho de uma rosa, de um cravo nascido.`},
+Filho de uma rosa, de um cravo nascido.
+
+Arre burriquito, vamos a Belém,
+Ver o Deus Menino que a Senhora tem.
+Que a Senhora tem, que a Senhora adora,
+Arre burriquito, vamos embora!`,nl:1},
 {id:'ah-vinde-todos',t:'Ah, vinde todos à porfia',o:'',l:'pt-PT'},
 {id:'vamos-cantar-as-janeiras',t:'Vamos cantar as Janeiras',o:'José Afonso',l:'pt-PT'},
 {id:'a-todos-um-bom-natal',t:'A todos um bom Natal',o:'Coro de Santo Amaro de Oeiras',l:'pt-PT'},
@@ -324,7 +329,7 @@ links.forEach((a,i)=>{a.addEventListener('focus',()=>mark(i));a.addEventListener
 
 const block=p=>{
   const e=document.createElement('p');
-  if(p.ref){e.className='ref';const l=document.createElement(p.v.length?'em':'span');l.lang='pt-PT';l.textContent=p.ref;e.appendChild(l)}
+  if(p.ref){e.className='ref';if(SONGS[cur].nl&&p.v.length){p.v.forEach(t=>{const l=document.createElement('span');l.textContent=t;e.appendChild(l)});return e}const l=document.createElement(p.v.length?'em':'span');l.lang='pt-PT';l.textContent=p.ref;e.appendChild(l)}
   p.v.forEach(t=>{const l=document.createElement('span'),m=/^(.*?)\s*\((bis|2x|x2|3x|x3)\)\s*$/i.exec(t);l.textContent=m?m[1]:t;if(m){const x=document.createElement('i');x.className='bis';x.lang='pt-PT';x.textContent=m[2].toLowerCase()==='bis'?'2×':m[2].replace(/x/i,'×');l.append(' ',x)}e.appendChild(l)});
   if(p.hint){const h=document.createElement('span');h.className='hint';h.lang='pt-PT';h.textContent='Cole a letra no ficheiro letras.js do site.';e.appendChild(h)}return e};
 // Divide as estrofes, por ordem, em k colunas com a coluna mais alta o mais baixa possível
