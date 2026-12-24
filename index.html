@@ -65,6 +65,7 @@ h1{font-size:4.8rem;margin-bottom:2rem}
 @media(max-width:560px){#cols{display:block}#cols section{margin:0}}
 #cols .todo small{color:var(--gold)}
 #toast{position:fixed;left:50%;bottom:7rem;transform:translateX(-50%);z-index:9;max-width:90%;background:var(--dark);color:var(--cream);font-size:1.3rem;padding:1rem 1.6rem;border-radius:1rem;text-align:center}
+#verse .bis{font-style:normal;font-size:.6em;font-weight:800;color:var(--dark);background:var(--gold);border-radius:1em;padding:.08em .55em;vertical-align:.2em}
 #verse .hint{display:block;font-size:.42em;font-weight:500;color:var(--soft);margin-top:.8em;white-space:normal}
 </style>
 <main id="home">
@@ -343,7 +344,7 @@ links.forEach((a,i)=>{a.addEventListener('focus',()=>mark(i));a.addEventListener
 const block=p=>{
   const e=document.createElement('p');
   if(p.ref){e.className='ref';const l=document.createElement(p.v.length?'em':'span');l.lang='pt-PT';l.textContent=p.ref;e.appendChild(l)}
-  p.v.forEach(t=>{const l=document.createElement('span');l.textContent=t;e.appendChild(l)});
+  p.v.forEach(t=>{const l=document.createElement('span'),m=/^(.*?)\s*\((bis|2x|x2|3x|x3)\)\s*$/i.exec(t);l.textContent=m?m[1]:t;if(m){const x=document.createElement('i');x.className='bis';x.lang='pt-PT';x.textContent=m[2].toLowerCase()==='bis'?'2×':m[2].replace(/x/i,'×');l.append(' ',x)}e.appendChild(l)});
   if(p.hint){const h=document.createElement('span');h.className='hint';h.lang='pt-PT';h.textContent='Cole a letra no ficheiro letras.js do site.';e.appendChild(h)}return e};
 // Divide as estrofes, por ordem, em k colunas com a coluna mais alta o mais baixa possível
 function split(ps,k){
